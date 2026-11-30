@@ -1,0 +1,16 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/cpp:1-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": {},
+    "ghcr.io/devcontainers/features/cmake:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools",
+        "geode-sdk.geode-sdk"
+      ]
+    }
+  },
+  "postCreateCommand": "pip install geode-cli && geode sdk setup"
+}

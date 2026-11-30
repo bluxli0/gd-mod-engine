@@ -1,0 +1,8 @@
+{
+  "name": "GD Mod Engine",
+  "id": "com.bluxli0.gdmodengine",
+  "version": "1.0.0",
+  "description": "A mod for Geometry Dash built via Folio/Geode",
+  "developers": ["bluxli0"],
+  "geode": "2.0.0"
+}
